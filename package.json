@@ -1,0 +1,16 @@
+{
+  "name": "learn-agents",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "agent.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "openai": "^6.34.0",
+    "readline": "^1.3.0"
+  }
+}

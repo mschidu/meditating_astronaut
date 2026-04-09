@@ -1,0 +1,19 @@
+{
+  "provider": {
+    "baseURL": "http://localhost:8080/v1",
+    "apiKey": "none"
+  },
+  "model": {
+    "name": "gemma",
+    "contextWindowTokens": 131072,
+    "estimatedCharsPerToken": 4
+  },
+  "prompt": {
+    "maxToolResultChars": 12000,
+    "maxMessageChars": 16000,
+    "maxHistoryMessages": 20,
+    "compactHistoryMessages": 8,
+    "reservedCompletionTokens": 24000,
+    "compactionTriggerRatio": 0.8
+  }
+}
